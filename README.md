@@ -1,3 +1,6 @@
+DEPRECATED: Please use [qumine/server](https://github.com/qumine/gateway) instead
+---
+
 QuMine - Ingress
 ---
 ![GitHub Release](https://img.shields.io/github/v/release/qumine/ingress-controller)
